@@ -43,3 +43,5 @@ The two standalone audits use the standard axioms propext, Classical.choice, and
 The official length tool counts 3,092 characters for this proof, 5,276 for xor2k's pending proof, and 8,916 for the original Gemini proof. The new version can be compared against the proof actually integrated into upstream main when the earlier PR has been decided. The repository preserves the earlier author's first-solve credit if it accepts a shorter proof.
 
 To check the shorter file in a separate working copy with the same setup, copy `research/mo-296656/RefinedLine.lean` to `proofs/mo-296656.lean` and run `tools/check.sh proofs/mo-296656.lean verdict-short.json`.
+
+The official local checker accepted both complete refutations of the exact catalogue target, using only propext, Classical.choice, and Quot.sound. See `verdict-original.json` and `verdict-refined-line.json`. Lean also checked that the two definitions used in the standalone criterion agree by reflexivity with the catalogue definitions.
