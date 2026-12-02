@@ -1,0 +1,3 @@
+'CommonSylow508996.generating_count_strictly_smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonSylow508996.realise_in_sylow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonSylow508996.nongenerating_same_classes' depends on axioms: [propext, Classical.choice, Quot.sound]

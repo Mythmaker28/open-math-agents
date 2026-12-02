@@ -1,0 +1,5 @@
+'SquareSingleton508996.third_is_square_and_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareSingleton508996.third_is_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareSingleton508996.lifted_pair_generates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareSingleton508996.root_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareSingleton508996.rigid_lifts_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]

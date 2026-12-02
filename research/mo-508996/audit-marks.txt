@@ -1,0 +1,2 @@
+'MarkCount508996.count_by_generated_subgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkCount508996.rigid_iff_profile_card' depends on axioms: [propext, Classical.choice, Quot.sound]
