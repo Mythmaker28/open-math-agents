@@ -1,0 +1,2 @@
+'HomeomorphMo296656.layeredHomeomorphPt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HomeomorphMo296656.layeredHomeomorphPt_half' depends on axioms: [propext, Classical.choice, Quot.sound]

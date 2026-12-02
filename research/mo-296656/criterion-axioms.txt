@@ -1,0 +1,5 @@
+CriterePointUnique.basicallyDisconnected_iff_no_partition.{u} (X : Type u) [TopologicalSpace X] [T35Space X] (p : X)
+  (hp : CriterePointUnique.UniqueNonIsolatedPoint X p) (hiw : CriterePointUnique.HasCountableInjectiveWeight X) :
+  CriterePointUnique.BasicallyDisconnected X ↔
+    ¬∃ A B, Disjoint A B ∧ A ∪ B = Set.univ \ {p} ∧ p ∈ closure A ∧ p ∈ closure B
+'CriterePointUnique.basicallyDisconnected_iff_no_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
